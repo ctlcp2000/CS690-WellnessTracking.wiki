@@ -23,28 +23,28 @@ Improve Emily's health & well-being by allowing her to effectively communicate w
 
 # Use Cases
 ### UC1: Track time of headache occurrence
-* FR1: Allow Emily to enter date and time of occurrence
-* FR2: Verify valid time and date are valid
-* FR3: Confirm selection
-* USE-1: Emily should be able to enter her information in under 30 seconds
+* [FR1: Allow Emily to enter date and time of occurrence](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/3)
+* [FR2: Verify valid time and date are valid](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/4)
+* [FR3: Confirm selection](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/5)
+* [USE-1: Emily should be able to enter her information in under 30 seconds](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/6)
 ### UC2: Track headache severity
-* FR1: Ask Emily the severity of her headache
-* FR2: Select severity from option 1-5
-* FR3: Confirm selection
-* REL-1: Emily should be able to enter her information without crashing the system
+* [FR1: Ask Emily the severity of her headache](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/7)
+* [FR2: Select severity from option 1-5](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/8)
+* [FR3: Confirm selection](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/9)
+* [REL-1: Emily should be able to enter her information without crashing the system](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/10)
 ### UC3: Track pain medication usage
-* FR1: Allow Emily to enter date and time she takes medication
-* FR2: Confirm selection
-* USE-1: Emily should be able to enter her information in under 30 seconds
+* [FR1: Allow Emily to enter date and time she takes medication](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/11)
+* [FR2: Confirm selection](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/12)
+* [USE-1: Emily should be able to enter her information in under 30 seconds](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/13)
 ### UC4: Report aggregate data on pain medication usage
-* FR1: Enter date minimum date of medication usage
-* FR2: Enter maximum date of medication
-* FR3: Verify dates are valid
-* FR4: Print dosages taken within that range
-* PERF-1: Responses should be instantaneous
+* [FR1: Enter date minimum date of medication usage](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/14)
+* [FR2: Enter maximum date of medication](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/15)
+* [FR3: Verify dates are valid](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/16)
+* [FR4: Print dosages taken within that range](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/17)
+* [PERF-1: Responses should be instantaneous](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/18)
 ### UC5: Report on headache trends
-* FR1: Enter date minimum date of headache data
-* FR2: Enter maximum date of headache data
-* FR3: Verify dates are valid
-* FR4: Print number of headaches in that range
-* FR5: Print average severity in that time
+* [FR1: Enter date minimum date of headache data](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/19)
+* [FR2: Enter maximum date of headache data](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/20)
+* [FR3: Verify dates are valid](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/21)
+* [FR4: Print number of headaches in that range](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/22)
+* [FR5: Print average severity in that time](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/23)
