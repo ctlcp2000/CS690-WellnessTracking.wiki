@@ -17,3 +17,6 @@ Emily's doctor texts her a reminder for her upcoming appointment. "Don't forget 
 
 ### Evening
 Back home, Emily feels frustrated about her lack of organization. Her symptoms come and go, and she's always too busy to keep track. "There has to be a simpler way to handle this," she thinks, but the thought drifts away as she prepares dinner.
+
+# Business Requirement
+Improve Emily's health & well-being by allowing her to effectively communicate with her doctor and manage her medication
