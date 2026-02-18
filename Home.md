@@ -22,9 +22,29 @@ Back home, Emily feels frustrated about her lack of organization. Her symptoms c
 Improve Emily's health & well-being by allowing her to effectively communicate with her doctor and manage her medication
 
 # Use Cases
-### UC1: Track headache time of occurence
+### UC1: Track time of headache occurrence
+* FR1: Allow Emily to enter date and time of occurrence
+* FR2: Verify valid time and date are valid
+* FR3: Confirm selection
+* USE-1: Emily should be able to enter her information in under 30 seconds
 ### UC2: Track headache severity
+* FR1: Ask Emily the severity of her headache
+* FR2: Select severity from option 1-5
+* FR3: Confirm selection
+* REL-1: Emily should be able to enter her information without crashing the system
 ### UC3: Track pain medication usage
+* FR1: Allow Emily to enter date and time she takes medication
+* FR2: Confirm selection
+* USE-1: Emily should be able to enter her information in under 30 seconds
 ### UC4: Report aggregate data on pain medication usage
+* FR1: Enter date minimum date of medication usage
+* FR2: Enter maximum date of medication
+* FR3: Verify dates are valid
+* FR4: Print dosages taken within that range
+* PERF-1: Responses should be instantaneous
 ### UC5: Report on headache trends
-### UC6: Output summary for doctor
+* FR1: Enter date minimum date of headache data
+* FR2: Enter maximum date of headache data
+* FR3: Verify dates are valid
+* FR4: Print number of headaches in that range
+* FR5: Print average severity in that time
