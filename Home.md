@@ -20,3 +20,11 @@ Back home, Emily feels frustrated about her lack of organization. Her symptoms c
 
 # Business Requirement
 Improve Emily's health & well-being by allowing her to effectively communicate with her doctor and manage her medication
+
+# Use Cases
+### UC1: Track headache time of occurence
+### UC2: Track headache severity
+### UC3: Track pain medication usage
+### UC4: Report aggregate data on pain medication usage
+### UC5: Report on headache trends
+### UC6: Output summary for doctor
