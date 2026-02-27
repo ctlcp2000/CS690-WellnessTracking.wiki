@@ -48,3 +48,7 @@ Improve Emily's health & well-being by allowing her to effectively communicate w
 * [FR3: Verify dates are valid](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/21)
 * [FR4: Print number of headaches in that range](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/22)
 * [FR5: Print average severity in that time](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/23)
+
+# Constraints
+* The UI will be console-based.
+* The project will be built using .NET 10 
