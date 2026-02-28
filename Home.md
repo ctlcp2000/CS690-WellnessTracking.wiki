@@ -51,4 +51,7 @@ Improve Emily's health & well-being by allowing her to effectively communicate w
 
 # Constraints
 * The UI will be console-based.
-* The project will be built using .NET 10 
+* The project will be built using .NET 10
+
+# Domain Model
+<img width="674" height="450" alt="690 Class Diagram" src="https://github.com/user-attachments/assets/ff5ca179-0400-45d7-943f-c92af40595f6" />
