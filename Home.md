@@ -27,15 +27,24 @@ Improve Emily's health & well-being by allowing her to effectively communicate w
 * [FR2: Verify valid time and date are valid](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/4)
 * [FR3: Confirm selection](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/5)
 * [USE-1: Emily should be able to enter her information in under 30 seconds](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/6)
+#### Activity Diagram
+<img width="101" height="297" alt="UC1 - Track Headache Datetime" src="https://github.com/user-attachments/assets/665be698-f64b-4495-ba47-41576c3a2243"/>
+
 ### UC2: Track headache severity
 * [FR1: Ask Emily the severity of her headache](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/7)
 * [FR2: Select severity from option 1-5](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/8)
 * [FR3: Confirm selection](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/9)
 * [REL-1: Emily should be able to enter her information without crashing the system](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/10)
+#### Activity Diagram
+<img width="101" height="297" alt="UC2 - Track Headache Severity" src="https://github.com/user-attachments/assets/4d482c66-f9d3-47f4-9d81-bd6cfea1dded"/>
+
 ### UC3: Track pain medication usage
 * [FR1: Allow Emily to enter date and time she takes medication](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/11)
-* [FR2: Confirm selection](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/12)
+* FR2: Enter pain medication type
+* [FR3: Confirm selection](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/12)
 * [USE-1: Emily should be able to enter her information in under 30 seconds](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/13)
+#### Activity Diagram
+
 ### UC4: Report aggregate data on pain medication usage
 * [FR1: Enter date minimum date of medication usage](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/14)
 * [FR2: Enter maximum date of medication](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/15)
