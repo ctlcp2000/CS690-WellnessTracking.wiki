@@ -41,7 +41,9 @@ Improve Emily's health & well-being by allowing her to effectively communicate w
 ### UC3: Track pain medication usage
 * [FR1: Allow Emily to enter date and time she takes medication](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/11)
 * FR2: Enter pain medication type
-* [FR3: Confirm selection](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/12)
+* FR3: Allow user to navigate back if the wrong type is entered
+* FR4: Enter pain medication dosage
+* [FR4: Confirm selection](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/12)
 * [USE-1: Emily should be able to enter her information in under 30 seconds](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/13)
 #### Activity Diagram
 
