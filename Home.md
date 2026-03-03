@@ -46,6 +46,7 @@ Improve Emily's health & well-being by allowing her to effectively communicate w
 * [FR4: Confirm selection](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/12)
 * [USE-1: Emily should be able to enter her information in under 30 seconds](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/13)
 #### Activity Diagram
+<img width="292" height="534" alt="Untitled" src="https://github.com/user-attachments/assets/e2122271-1055-40da-b6ad-89a83d42edc2" />
 
 ### UC4: Report aggregate data on pain medication usage
 * [FR1: Enter date minimum date of medication usage](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/14)
@@ -53,12 +54,15 @@ Improve Emily's health & well-being by allowing her to effectively communicate w
 * [FR3: Verify dates are valid](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/16)
 * [FR4: Print dosages taken within that range](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/17)
 * [PERF-1: Responses should be instantaneous](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/18)
+#### Activity Diagram
+
 ### UC5: Report on headache trends
 * [FR1: Enter date minimum date of headache data](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/19)
 * [FR2: Enter maximum date of headache data](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/20)
 * [FR3: Verify dates are valid](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/21)
 * [FR4: Print number of headaches in that range](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/22)
 * [FR5: Print average severity in that time](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/23)
+#### Activity Diagram
 
 # Constraints
 * The UI will be console-based.
