@@ -52,9 +52,10 @@ Improve Emily's health & well-being by allowing her to effectively communicate w
 * [FR1: Enter date minimum date of medication usage](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/14)
 * [FR2: Enter maximum date of medication](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/15)
 * [FR3: Verify dates are valid](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/16)
-* [FR4: Print dosages taken within that range](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/17)
+* [FR4: Print type and dosages taken within that range](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/17)
 * [PERF-1: Responses should be instantaneous](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/18)
 #### Activity Diagram
+<img width="309" height="650" alt="Untitled (2)" src="https://github.com/user-attachments/assets/f4a0d061-eb67-4932-aa47-4299d23c0f32" />
 
 ### UC5: Report on headache trends
 * [FR1: Enter date minimum date of headache data](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/19)
@@ -63,6 +64,7 @@ Improve Emily's health & well-being by allowing her to effectively communicate w
 * [FR4: Print number of headaches in that range](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/22)
 * [FR5: Print average severity in that time](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/23)
 #### Activity Diagram
+<img width="309" height="650" alt="image" src="https://github.com/user-attachments/assets/458ea929-07c9-47d7-bab2-ac5dd0219505" />
 
 # Constraints
 * The UI will be console-based.
