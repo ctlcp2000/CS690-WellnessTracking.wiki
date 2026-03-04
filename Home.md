@@ -76,3 +76,5 @@ Improve Emily's health & well-being by allowing her to effectively communicate w
 # Architecture Diagram
 <img width="613" height="224" alt="image" src="https://github.com/user-attachments/assets/e628ffd5-db05-4a99-a3e5-18da3409e3d9" />
 
+# User Interface Design
+<img width="337" height="142" alt="image" src="https://github.com/user-attachments/assets/cb6131cb-af55-49e2-b155-f9fc53a3301e" />
