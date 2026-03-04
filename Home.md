@@ -71,7 +71,7 @@ Improve Emily's health & well-being by allowing her to effectively communicate w
 * The project will be built using .NET 10
 
 # Domain Model
-<img width="674" height="450" alt="690 Class Diagram" src="https://github.com/user-attachments/assets/ff5ca179-0400-45d7-943f-c92af40595f6" />
+<img width="693" height="451" alt="image" src="https://github.com/user-attachments/assets/269e30d3-df14-40cb-acc8-dcf67423a37c" />
 
 # Architecture Diagram
 <img width="613" height="224" alt="image" src="https://github.com/user-attachments/assets/e628ffd5-db05-4a99-a3e5-18da3409e3d9" />
