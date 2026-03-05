@@ -28,7 +28,7 @@ Improve Emily's health & well-being by allowing her to effectively communicate w
 * [FR3: Confirm selection](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/5)
 * [USE-1: Emily should be able to enter her information in under 30 seconds](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/6)
 #### Activity Diagram
-<img width="101" height="297" alt="UC1 - Track Headache Datetime" src="https://github.com/user-attachments/assets/665be698-f64b-4495-ba47-41576c3a2243"/>
+<img width="177" height="487" alt="image" src="https://github.com/user-attachments/assets/38d05d79-67d7-44c1-80a1-c8cf120bba6f" />
 
 ### UC2: Track headache severity
 * [FR1: Ask Emily the severity of her headache](https://github.com/ctlcp2000/CS690-BusShuttleProject/issues/7)
