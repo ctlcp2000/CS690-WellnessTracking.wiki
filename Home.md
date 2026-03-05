@@ -1,5 +1,3 @@
-Welcome to the CS690-BusShuttleProject wiki!
-
 # Project Summary
 ## A Day in the Life of Emily
 
