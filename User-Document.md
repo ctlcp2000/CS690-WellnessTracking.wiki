@@ -1,0 +1,40 @@
+# Wellness Tracking
+The Wellness Tracking Application is used to track headache occurrences and then generate a report on them that can be used for the doctor.
+
+## Usage
+### 1. Add a headache
+- When opening the app, select the 'Enter Headache Occurrence' option:
+<img width="278" height="83" alt="image" src="https://github.com/user-attachments/assets/0b7b1bcc-4a6f-46c5-9e88-085bca0b1fa6" />
+
+- You will be prompted to enter the date of your headache in a yyyy-MM-dd format:
+<img width="530" height="32" alt="image" src="https://github.com/user-attachments/assets/23f50efb-23ae-4b83-95a1-e12975827dc0" />
+
+- You will be prompted to enter the time of your headache in a hh:mm tt format:
+<img width="557" height="20" alt="image" src="https://github.com/user-attachments/assets/65073e80-628f-45d0-b354-9769976bc62d" />
+
+- After verifying the date and time, you will choose a severity of the headache from 1-5:
+<img width="172" height="99" alt="image" src="https://github.com/user-attachments/assets/fcbf0a49-a91f-458d-b94d-d874b24025c0" />
+
+- Once verifying the severity, your headache is saved!
+
+### 2. Report on headache trends
+- To report on headache trends, select the 'Print Headache Occurrence Report' option from the home prompt:
+<img width="260" height="88" alt="image" src="https://github.com/user-attachments/assets/feb1d49a-7c1c-4d4d-ba04-a2489e8408b4" />
+
+- You will be prompted to enter the minimum date of your headache report in a yyyy-MM-dd format:
+<img width="700" height="26" alt="image" src="https://github.com/user-attachments/assets/a5e607af-bae4-4731-9fb8-478e42d67dfd" />
+
+- You will be prompted to enter the minimum time of your headache report in a hh:mm tt format:
+<img width="700" height="17" alt="image" src="https://github.com/user-attachments/assets/0699f47a-0f33-4ed7-87c9-c73e406a82c8" />
+
+- You will be prompted to enter the maximum date of your headache report in a yyyy-MM-dd format:
+<img width="623" height="26" alt="image" src="https://github.com/user-attachments/assets/a7cc227c-9131-4ce7-8b0f-1ea3321e71cd" />
+
+- You will be prompted to enter the maximum time of your headache report in a hh:mm tt format:
+<img width="630" height="18" alt="image" src="https://github.com/user-attachments/assets/2e8bb2e0-5ff0-468f-a352-0ec5d3521d2c" />
+
+- A final report will give you all the headaches between the selected time period with the average severity:
+<img width="740" height="35" alt="image" src="https://github.com/user-attachments/assets/ee5b8c36-52fc-4dbb-97c2-3fccfa21686d" />
+
+
+
