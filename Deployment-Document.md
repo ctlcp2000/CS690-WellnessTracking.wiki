@@ -2,7 +2,7 @@
 Ensure that .NET 10 is installed on your system.
 
 # Installation
-From the releases section on Github, download the executable file.
+From the [releases](https://github.com/ctlcp2000/CS690-WellnessTracking/releases/tag/v1.0) section on Github, download the executable file.
 
 <img width="257" height="89" alt="image" src="https://github.com/user-attachments/assets/788b8612-ec33-49d3-be9c-3f1aacc2d9c4" />
 
