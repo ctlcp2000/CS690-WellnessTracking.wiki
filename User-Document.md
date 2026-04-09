@@ -36,5 +36,5 @@ The Wellness Tracking Application is used to track headache occurrences and then
 - A final report will give you all the headaches between the selected time period with the average severity:
 <img width="740" height="35" alt="image" src="https://github.com/user-attachments/assets/ee5b8c36-52fc-4dbb-97c2-3fccfa21686d" />
 
-
-
+### 3. Add headache treatment
+- When opening the app, select the 'Enter Headache Treatment' option:
