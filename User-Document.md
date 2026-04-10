@@ -32,7 +32,7 @@ The Wellness Tracking Application is used to track headache occurrences and then
 
 - You will be prompted to enter the maximum time of your headache report in a hh:mm tt format:
 <img width="630" height="18" alt="image" src="https://github.com/user-attachments/assets/2e8bb2e0-5ff0-468f-a352-0ec5d3521d2c" />
-
+ 
 - A final report will give you all the headaches between the selected time period with the average severity:
 <img width="740" height="35" alt="image" src="https://github.com/user-attachments/assets/ee5b8c36-52fc-4dbb-97c2-3fccfa21686d" />
 
@@ -52,3 +52,22 @@ The Wellness Tracking Application is used to track headache occurrences and then
 <img width="139" height="112" alt="image" src="https://github.com/user-attachments/assets/5e908408-bf48-4404-bd6d-0d5483ec3a38" />
 
 - Once confirming your dosage it will be saved in the system!
+
+### Report on pain medication
+- To report on pain medication taken, select the 'Print Pain Medication Report' option from the home prompt:
+<img width="215" height="114" alt="image" src="https://github.com/user-attachments/assets/d0a24f24-3c86-4049-95e6-70f82702e2c5" />
+
+- You will be prompted to enter the minimum date of your pain medication report in a yyyy-MM-dd format:
+<img width="524" height="21" alt="image" src="https://github.com/user-attachments/assets/22e8d84a-5016-4f3b-ac7e-47711a47190c" />
+
+- You will be prompted to enter the minimum time of your pain medication report in a hh:mm tt format:
+<img width="532" height="17" alt="image" src="https://github.com/user-attachments/assets/431888f6-f443-486b-a4bb-c9adaceeb3e5" />
+
+- You will be prompted to enter the maximum date of your pain medication report in a yyyy-MM-dd format:
+<img width="523" height="23" alt="image" src="https://github.com/user-attachments/assets/0a6f290f-0964-4f84-b9d5-15e4fc92201b" />
+
+- You will be prompted to enter the maximum time of your pain medication report in a hh:mm tt format:
+<img width="533" height="18" alt="image" src="https://github.com/user-attachments/assets/5bfafb6c-14a8-4c70-9f24-95885ffef561" />
+
+- A final report will give you all the pain medication you took in the selected time period with the doses as well:
+<img width="496" height="79" alt="image" src="https://github.com/user-attachments/assets/6ed0799e-f16c-4bb1-baaa-77508b52fe40" />
