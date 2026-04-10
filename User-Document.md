@@ -53,7 +53,7 @@ The Wellness Tracking Application is used to track headache occurrences and then
 
 - Once confirming your dosage it will be saved in the system!
 
-### Report on pain medication
+### 4. Report on pain medication
 - To report on pain medication taken, select the 'Print Pain Medication Report' option from the home prompt:
 <img width="215" height="114" alt="image" src="https://github.com/user-attachments/assets/d0a24f24-3c86-4049-95e6-70f82702e2c5" />
 
