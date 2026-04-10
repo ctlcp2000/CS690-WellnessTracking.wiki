@@ -38,3 +38,17 @@ The Wellness Tracking Application is used to track headache occurrences and then
 
 ### 3. Add headache treatment
 - When opening the app, select the 'Enter Headache Treatment' option:
+<img width="200" height="92" alt="image" src="https://github.com/user-attachments/assets/b4d69946-5457-454f-b923-6f867eced92c" />
+
+- You will be prompted to enter the date of your headache treatment in a yyyy-MM-dd format:
+<img width="463" height="38" alt="image" src="https://github.com/user-attachments/assets/53db5a8b-1580-409a-bab7-1177dd5b0acb" />
+
+- You will be prompted to enter the time of your headache in a hh:mm tt format:
+<img width="436" height="19" alt="image" src="https://github.com/user-attachments/assets/63d8d0ce-99ca-4f01-a25b-9a1393650ea7" />
+
+- After verifying the date and time, you will enter the medicine you took and select a dosage:
+<img width="265" height="15" alt="image" src="https://github.com/user-attachments/assets/85ba62b2-873b-4ad3-bc03-ed6754e1ace4" />
+
+<img width="139" height="112" alt="image" src="https://github.com/user-attachments/assets/5e908408-bf48-4404-bd6d-0d5483ec3a38" />
+
+- Once confirming your dosage it will be saved in the system!
